@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Our Services</h2>
+<p id="service-text">Click the button to see our services</p>
+
+<button onclick="showServices()">Show Services</button>
+
+<script>
+    function showServices() {
+        document.getElementById("service-text").innerText =
+            "Web Development | Django | APIs | Data Analysis";
+    }
+</script>
+
+{% endblock %}

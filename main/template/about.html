@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>About Us</h2>
+<p id="about-text">Want to know more?</p>
+
+<button onclick="reveal()">Reveal</button>
+
+<script>
+    function reveal() {
+        document.getElementById("about-text").innerText =
+            "We build scalable Django applications 🚀";
+    }
+</script>
+
+{% endblock %}

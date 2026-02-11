@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Django Home</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">MyDjango</h2>
+        <ul>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to our Django page🚀</h1>
+        <p>HTML + CSS fully rendered using Django server</p>
+        <a href="{% url 'home' %}" class="btn">Get Started</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyDjango | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

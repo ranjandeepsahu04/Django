@@ -1,0 +1,30 @@
+
+
+
+
+
+
+{% extends "base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>{{ todo_list.name }}</h3>
+    <div>
+        <a href="{% url 'task-create' todo_list.pk %}" class="btn btn-primary btn-sm">+ Add Task</a>
+        <a href="{% url 'list-delete' todo_list.pk %}" class="btn btn-danger btn-sm">Delete</a>
+    </div>
+</div>
+
+<ul class="list-group mb-3">
+    {% for task in tasks %}
+        <li class="list-group-item">
+            <strong>{{ task.title }}</strong><br>
+            <small class="text-muted">{{ task.description }}</small>
+        </li>
+    {% empty %}
+        <li class="list-group-item text-muted">No tasks yet</li>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'list-list' %}" class="btn btn-outline-secondary btn-sm">← Back</a>
+{% endblock %}

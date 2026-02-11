@@ -1,0 +1,12 @@
+python manage.py shell
+from polls.models import users
+u=users(first_name='sudeepta', last_name='Jena', email='puja12@gmail.com')
+u.save()
+
+u.first_name   (#for firstname)
+u.last_name    (#for lastname)
+u.email        (# for email)
+
+users.objects.all()      (#to get all objects/users)
+users.objects.all().values() /    (#to get the all the values)
+users.objects.get(id=) / users.objects.all().values()(1) / users.objects.all().values().get(id=)       (#to get a particulary id value)

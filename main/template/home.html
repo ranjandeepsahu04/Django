@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 id="title">Home Page</h2>
+<p id="message">Welcome to the Home page</p>
+
+<button onclick="changeText()">Click Me</button>
+
+<script>
+    function changeText() {
+        document.getElementById("title").innerText = "Hello 👋";
+        document.getElementById("message").innerText =
+            "You just interacted with the page!";
+    }
+</script>
+
+{% endblock %}
